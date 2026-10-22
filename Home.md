@@ -1,5 +1,5 @@
 # Eye Packs!
-### adding your own eyes to the hydEyes framework
+### Adding your own eyes to the hydEyes framework:
 
 This mod (`hydEyes`) doubles as a framework: any other mod can add its
 own eye colors and they show up in the character creation dropdown, persist,
